@@ -1,1 +1,1 @@
-Welcome to the enhydris wiki!
+Enhydris is full documented at http://enhydris.readthedocs.org/.
